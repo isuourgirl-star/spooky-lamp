@@ -1,26 +1,25 @@
-# Project Name/Title Goes Here
-This will serve as a brief description of your projects. Limit this to three sentences because it can become overly long at that point. This copy should draw the user in and make her/him want to read more.
-
+PixelVision lamp
+How can coding and creativity turn an ordinary lamp into something extraordinary? For my PixelVision Lamp project, I combined programming, LED lights, and a 3D-printed Minecraft design to bring my creation to life. Keep reading to see how I made it happen!
 | **Engineer** | **School** | **Area of Interest** | **Grade** |
 |:--:|:--:|:--:|:--:|
-| Your Name| Current Highschool | Mechanical Engineering | Senior 
+| Mimi | East High School | Mechanical Engineering | Junior 
 
 ![Relevant Name](https://live.staticflickr.com/65535/52852175615_c29c92411d_c.jpg)
 
-# Final Milestone
+#  First Milestone
+https://youtu.be/EoEWqdVrrbc?si=PNW_84ON1zVgDcG1
 
-My final milestone, I've come a long way from where I started just a couple of months ago and have added a lot to my project. I've stripped away a lot of the parts that were originally on the robot to create room for my kicking arm. I changed the code a lot to accommodate the second H-Bridge which I go more in-depth about in my video below. I've loved this journey so far and I can't wait to see where this takes me in my future career.
+For my PixelVision Lamp project, I programmed an Adafruit HalloWing M0 to display different types of eyes, such as a human eye, a newt eye, and many more. I thought it would be cool to have different eye designs that could make my lamp look unique and interesting. To connect the LED lights to the eyes, I soldered the wires from the Adafruit HalloWing M0 to the LED strip wires so everything could work together.
 
+One challenge I had was getting the LEDs to light up correctly. To fix this, I changed the programming settings so the Adafruit HalloWing M0 would use NeoPixel Jack Pin 4 instead of NeoPixel Pin 8, which was the default pin. After making this change, I was able to control the LED lights the way I wanted. I also programmed the board to control how many LEDs would turn on.
+
+Before putting the LED strip inside my Minecraft 3D-printed lamp, I measured it to make sure it would fit properly. Once I found the right length, I carefully cut the strip to size. This helped make sure the LEDs would fit inside the lamp without getting in the way.
+
+After finishing the soldering, wiring, measuring, and programming, I finally brought everything together to complete my PixelVision Lamp! I really enjoyed this project because I got to combine coding, electronics, and hands-on building. I also learned more about soldering, working with LEDs, and programming a microcontroller. Seeing all the pieces come together and watching my lamp light up with different eye designs made all the work worth it!
 [![Final Arduino Project](https://res.cloudinary.com/marcomontalbano/image/upload/v1682461069/video_to_markdown/images/youtube--IPL8EP8abRU-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=IPL8EP8abRU "Final Arduino Project")
 
 # Final Schematic Sir Kickington 
-![Relevant Name](https://live.staticflickr.com/65535/52833486018_300de50504_h.jpg)
+https://live.staticflickr.com/65535/55672199843_e5850c2abe_q.jpg
+# Final Milestone
+  https://live.staticflickr.com/65535/55672262994_374e80e7e6_q.jpg
 
-
-
-# First Milestone
-  
-
-My first milestone was being able to first build the Adruino car, then, be able to code using Arduino IDE allowing the car to move. I also have enough knowledge to be able to talk about in detail what the Arduino Uno microcontroller is and how an H-Bridge works.
-
-[![First Arduino Car Milestone](https://res.cloudinary.com/marcomontalbano/image/upload/v1679433959/video_to_markdown/images/youtube--gYL3vr7hr5U-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=gYL3vr7hr5U&t=1s "First Arduino Car Milestone")
