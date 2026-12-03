@@ -17,3 +17,5 @@ After finishing the soldering, wiring, measuring, and programming, I finally bro
 
 ([![Mimi demo'ing her lantern's electronics ](https://thumbs.video-to-markdown.com/3cb66731.jpg)](https://youtu.be/EoEWqdVrrbc))]
 
+![Relevant Name](https://live.staticflickr.com/65535/55672095871_18bccf81d9_q.jpg)
+
