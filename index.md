@@ -16,10 +16,12 @@ Before putting the LED strip inside my Minecraft 3D-printed lamp, I measured and
 
 I enjoyed this project because I learned more about soldering, electronics, and working with LEDs. Seeing my finished lamp light up with different eye designs made all the hard work worth it
 
-([![Mimi demo'ing her lantern's electronics ](https://thumbs.video-to-markdown.com/3cb66731.jpg)](https://youtu.be/EoEWqdVrrbc))]
+# Final Milestone Video-
 
-#  First Milestone
+[![Mimi demo'ing her lantern's electronics ](https://thumbs.video-to-markdown.com/3cb66731.jpg)](https://youtu.be/EoEWqdVrrbc)
+#  
 ![Relevant Name](https://live.staticflickr.com/65535/55672095871_18bccf81d9_z.jpg)
 
+#  First Milestone
 
 I programmed an Adafruit HalloWing M0 to display different types of eyes, such as a human eye, a newt eye, and many more. I changed the programming settings so the Adafruit HalloWing M0 would use NeoPixel Jack Pin 4 instead of NeoPixel Pin 8, which was the default pin. I also programmed the board to control how many LEDs would turn on.
