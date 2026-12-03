@@ -1,21 +1,23 @@
 PixelVision lamp
 How can coding and creativity turn an ordinary lamp into something extraordinary? For my PixelVision Lamp project, I combined programming, LED lights, and a 3D-printed Minecraft design to bring my creation to life. Keep reading to see how I made it happen!
-| **Engineer** | **School** | **Area of Interest** | **Grade** |
+| **Mimi** | **East High School** | **Mechanical Engineering** | **Junior** |
 |:--:|:--:|:--:|:--:|
-| Mimi | East High School | Mechanical Engineering | Junior 
 
-![Relevant Name](https://live.staticflickr.com/65535/55672262994_374e80e7e6_q.jpg)
+![Relevant Name](https://live.staticflickr.com/65535/55672262994_374e80e7e6_z.jpg )
 
-#  First Milestone
-For my PixelVision Lamp project, I programmed an Adafruit HalloWing M0 to display different types of eyes, such as a human eye, a newt eye, and many more. I thought it would be cool to have different eye designs that could make my lamp look unique and interesting. To connect the LED lights to the eyes, I soldered the wires from the Adafruit HalloWing M0 to the LED strip wires so everything could work together.
+#  Final Milestone
 
-One challenge I had was getting the LEDs to light up correctly. To fix this, I changed the programming settings so the Adafruit HalloWing M0 would use NeoPixel Jack Pin 4 instead of NeoPixel Pin 8, which was the default pin. After making this change, I was able to control the LED lights the way I wanted. I also programmed the board to control how many LEDs would turn on.
+For my PixelVision Lamp project, I used an Adafruit HalloWing M0 to display different eye designs, such as a human eye and a newt eye, to make my lamp unique. I soldered the wires from the board to the LED strip so the lights could work with the eyes.
 
-Before putting the LED strip inside my Minecraft 3D-printed lamp, I measured it to make sure it would fit properly. Once I found the right length, I carefully cut the strip to size. This helped make sure the LEDs would fit inside the lamp without getting in the way.
+One challenge I had was getting the LEDs to light up correctly, so I checked the connections to make sure everything worked.
 
-After finishing the soldering, wiring, measuring, and programming, I finally brought everything together to complete my PixelVision Lamp! I really enjoyed this project because I got to combine coding, electronics, and hands-on building. I also learned more about soldering, working with LEDs, and programming a microcontroller. Seeing all the pieces come together and watching my lamp light up with different eye designs made all the work worth it!
+Before putting the LED strip inside my Minecraft 3D-printed lamp, I measured and cut it to the right length so it would fit properly.
 
+I enjoyed this project because I learned more about soldering, electronics, and working with LEDs. Seeing my finished lamp light up with different eye designs made all the hard work worth it!
 ([![Mimi demo'ing her lantern's electronics ](https://thumbs.video-to-markdown.com/3cb66731.jpg)](https://youtu.be/EoEWqdVrrbc))]
 
-![Relevant Name](https://live.staticflickr.com/65535/55672095871_18bccf81d9_q.jpg)
+#  First Milestone
+![Relevant Name](https://live.staticflickr.com/65535/55672095871_18bccf81d9_z.jpg)
 
+
+I programmed an Adafruit HalloWing M0 to display different types of eyes, such as a human eye, a newt eye, and many more. I changed the programming settings so the Adafruit HalloWing M0 would use NeoPixel Jack Pin 4 instead of NeoPixel Pin 8, which was the default pin. I also programmed the board to control how many LEDs would turn on.
