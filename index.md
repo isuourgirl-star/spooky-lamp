@@ -13,7 +13,8 @@ One challenge I had was getting the LEDs to light up correctly, so I checked the
 
 Before putting the LED strip inside my Minecraft 3D-printed lamp, I measured and cut it to the right length so it would fit properly.
 
-I enjoyed this project because I learned more about soldering, electronics, and working with LEDs. Seeing my finished lamp light up with different eye designs made all the hard work worth it!
+I enjoyed this project because I learned more about soldering, electronics, and working with LEDs. Seeing my finished lamp light up with different eye designs made all the hard work worth it
+
 ([![Mimi demo'ing her lantern's electronics ](https://thumbs.video-to-markdown.com/3cb66731.jpg)](https://youtu.be/EoEWqdVrrbc))]
 
 #  First Milestone
