@@ -1,8 +1,8 @@
 #  Pixel-Vision Lamp
 
 How can coding and creativity turn an ordinary lamp into something extraordinary? For my PixelVision Lamp project, I combined programming, LED lights, and a 3D-printed Minecraft design to bring my creation to life. Keep reading to see how I made it happen!
+
 | **Mimi** | **East High School** | **Mechanical Engineering** | **Junior** |
-|:--:|:--:|:--:|:--:|
 
 ![Relevant Name](https://live.staticflickr.com/65535/55672262994_374e80e7e6_z.jpg )
 
